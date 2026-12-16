@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Hasnat 👋
 
-<!--
-**hasnat-engineer/hasnat-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Graduate | Aspiring Applied AI Engineer | ML Researcher**
 
-Here are some ideas to get you started:
+I'm passionate about artificial intelligence, machine learning and building reliable software systems. Currently, I'm developing my practical engineering skills through hands-on learning and research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+
+- Strengthening Python programming fundamentals.
+- Developing practical software engineering skills.
+- Learning Applied AI Engineering.
+- Exploring machine learning and research methodologies.
+
+## 🔬 Research Interests
+
+- Machine Learning and Classification
+- Similarity Measures and K-Nearest Neighbors
+- Multimodal Artificial Intelligence
+- AI for Neurodegenerative Disease Research
+
+## 💻 Technical Focus
+
+- Python
+- Machine Learning
+- Software Engineering
+- Git & GitHub
+
+## 📚 Current Project
+
+**30 Days of Python**
+
+A hands-on programming journey focused on problem-solving, clean code and consistent engineering practice.
+
+## 🎯 Career Goal
+
+To become an Applied AI Engineer capable of designing, evaluating and deploying reliable production-grade AI systems.
+
+---
+
+*Learning consistently. Building practically. Improving every day.*
